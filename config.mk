@@ -1,6 +1,6 @@
 # Namespaces
 PRODUCT_SOONG_NAMESPACES += \
-    vendor/xiaomi/GoogleCamera
+    vendor/google/GoogleCamera
 
 # Packages
 PRODUCT_PACKAGES += \
